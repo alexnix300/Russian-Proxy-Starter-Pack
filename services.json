@@ -1,0 +1,39 @@
+{
+  "services": {
+    "anthropic": {
+      "name": "Anthropic (Claude)",
+      "enabled": true,
+      "domains": ["anthropic.com", "claude.ai"]
+    },
+    "openai": {
+      "name": "OpenAI (ChatGPT)",
+      "enabled": true,
+      "domains": ["openai.com", "chatgpt.com", "oaiusercontent.com"]
+    },
+    "cursor": {
+      "name": "Cursor IDE",
+      "enabled": true,
+      "domains": ["cursor.sh", "cursor.com", "cursorapi.com"]
+    },
+    "discord": {
+      "name": "Discord",
+      "enabled": true,
+      "domains": ["discord.com", "discord.gg", "discordapp.com"]
+    },
+    "linkedin": {
+      "name": "LinkedIn",
+      "enabled": true,
+      "domains": ["linkedin.com"]
+    },
+    "npm": {
+      "name": "npm Registry",
+      "enabled": false,
+      "domains": ["npmjs.org", "npmjs.com", "registry.npmjs.org"]
+    },
+    "sentry": {
+      "name": "Sentry",
+      "enabled": true,
+      "domains": ["sentry.io"]
+    }
+  }
+}
